@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF0F5"/>
+      <stop offset="100%" stop-color="#F7C7DA"/>
+    </linearGradient>
+    <linearGradient id="lips" x1="14" y1="22" x2="50" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D94A80"/>
+      <stop offset="100%" stop-color="#9A2E58"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="16.5" stroke="#E59AB6" stroke-width="1.5"/>
+  <!-- Glossy Mona Cosmetics Lips -->
+  <path d="M13 33.5C18.5 25.5 25 24 32 28.2C39 24 45.5 25.5 51 33.5C45.5 42.5 39 45.5 32 45.5C25 45.5 18.5 42.5 13 33.5Z" fill="url(#lips)"/>
+  <path d="M16.5 33.5C22.5 35.4 27.5 35.4 32 34C36.5 35.4 41.5 35.4 47.5 33.5" stroke="#FFF0F5" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Gloss Highlight -->
+  <path d="M23 39.2C26.5 41.4 31.5 41.8 35.5 40.4" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="40.5" cy="38.2" r="1.4" fill="#FFFFFF" opacity="0.85"/>
+  <!-- Sparkle -->
+  <path d="M47.5 14L48.8 17.7L52.5 19L48.8 20.3L47.5 24L46.2 20.3L42.5 19L46.2 17.7L47.5 14Z" fill="#A94F70"/>
+</svg>

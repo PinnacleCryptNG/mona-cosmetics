@@ -881,6 +881,7 @@ footer {
 
 .portrait-stage {
   position: relative;
+  overflow-x: clip;
   width: min(410px, 100%);
   display: flex;
   flex-direction: column;
@@ -904,7 +905,7 @@ footer {
   top: -14px;
   width: 364px;
   height: 364px;
-  max-width: calc(100% + 16px);
+  max-width: 100%;
   border-radius: 50%;
   border: 1.5px dashed rgba(178, 69, 112, 0.34);
   pointer-events: none;
@@ -1662,6 +1663,7 @@ footer {
 
 .contact-links {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
   margin-top: 24px;
 }
@@ -1719,6 +1721,7 @@ footer {
   color: #ffffff;
   overflow: hidden;
   text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .copy-btn {
@@ -2054,7 +2057,11 @@ footer {
   .landing-grid,
   .about-editorial,
   .contact-shell {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-shell > * {
+    min-width: 0;
   }
 
   .landing-visual {
